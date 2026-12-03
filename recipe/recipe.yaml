@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.9.20261122"
+  version: "0.9.9.20261202"
 
 package:
   name: types-retry
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-retry/types_retry-${{ version }}.tar.gz
-  sha256: fb46ceab866991de8e36356e0a403fe37addca6bb57afd0e766c8a9117e54e63
+  sha256: 3c3405844000f854346a98abffe924d0c4518072acf4b0ca23123a5015785a9f
 
 build:
   number: 0
